@@ -5,7 +5,13 @@ const LanguageContext = createContext(null);
 
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState(
-    () => localStorage.getItem("jrj-lang") || "en"
+    () => {
+      const saved = localStorage.getItem("jrj-lang");
+      if (saved && translations[saved]) return saved;
+      const browser = navigator.language.toLowerCase();
+      if (browser.startsWith("es")) return "es";
+      return "en";
+    }
   );
 
   useEffect(() => {
@@ -14,7 +20,7 @@ export function LanguageProvider({ children }) {
   }, [lang]);
 
   function t(key) {
-    return translations[lang][key] || key;
+    return translations[lang]?.[key] || translations.en[key] || key;
   }
 
   function toggleLang() {
