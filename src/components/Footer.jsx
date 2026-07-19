@@ -25,16 +25,16 @@ export default function Footer() {
           <div className="footer-col">
             <p className="footer-col-label">{t("footer.nav")}</p>
             <Link to="/">{t("nav.home")}</Link>
+            <a href="/#join">{t("nav.join")}</a>
             <Link to="/about-us">{t("nav.about")}</Link>
             <Link to="/services">{t("nav.services")}</Link>
-            <a href="/#coverage">{t("nav.coverage")}</a>
-            <a href="/#contact">{t("nav.contact")}</a>
+            <Link to="/for-research-teams">{t("nav.researchers")}</Link>
           </div>
           <div className="footer-col">
-            <p className="footer-col-label">{t("footer.regions")}</p>
-            <span>LATAM</span>
-            <span>United States</span>
-            <span>{t("footer.other")}</span>
+            <p className="footer-col-label">{t("footer.legal")}</p>
+            <Link to="/privacy">{t("footer.privacy")}</Link>
+            <Link to="/participant-terms">{t("footer.terms")}</Link>
+            <Link to="/data-request">{t("footer.data")}</Link>
           </div>
         </div>
       </div>

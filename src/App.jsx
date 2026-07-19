@@ -6,6 +6,9 @@ import CookieBanner from "./components/CookieBanner";
 import Home from "./pages/Home";
 import AboutUs from "./pages/AboutUs";
 import Services from "./pages/Services";
+import ForResearchTeams from "./pages/ForResearchTeams";
+import LegalPage from "./pages/LegalPage";
+import DataRequest from "./pages/DataRequest";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -24,6 +27,10 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/for-research-teams" element={<ForResearchTeams />} />
+        <Route path="/privacy" element={<LegalPage type="privacy" />} />
+        <Route path="/participant-terms" element={<LegalPage type="terms" />} />
+        <Route path="/data-request" element={<DataRequest />} />
       </Routes>
       <Footer />
       <CookieBanner />
