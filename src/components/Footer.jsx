@@ -25,7 +25,7 @@ export default function Footer() {
           <div className="footer-col">
             <p className="footer-col-label">{t("footer.nav")}</p>
             <Link to="/">{t("nav.home")}</Link>
-            <a href="/#join">{t("nav.join")}</a>
+            <Link to="/join">{t("nav.join")}</Link>
             <Link to="/about-us">{t("nav.about")}</Link>
             <Link to="/services">{t("nav.services")}</Link>
             <Link to="/for-research-teams">{t("nav.researchers")}</Link>

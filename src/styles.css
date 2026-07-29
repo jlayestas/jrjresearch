@@ -108,6 +108,18 @@ textarea {
   opacity: 1;
 }
 
+.site-nav a.nav-secondary {
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  opacity: 0.85;
+  font-size: 0.85rem;
+}
+
+.site-nav a.nav-secondary:hover {
+  opacity: 1;
+}
+
 .lang-switch,
 .nav-toggle {
   border: 0;

@@ -45,10 +45,14 @@ export default function Header() {
       </button>
 
       <nav className="site-nav">
-        <a href="/#how-it-works">{t("nav.how")}</a>
-        <a href="/#join">{t("nav.join")}</a>
+        <Link to="/">{t("nav.home")}</Link>
         <Link to="/about-us">{t("nav.about")}</Link>
+        <Link to="/services">{t("nav.services")}</Link>
+        <a href="/#coverage">{t("nav.coverage")}</a>
+        <a href="/#industries">{t("nav.industries")}</a>
         <Link to="/for-research-teams">{t("nav.researchers")}</Link>
+        <a href="/#contact">{t("nav.contact")}</a>
+        <Link className="nav-secondary" to="/join">{t("nav.join")}</Link>
         <button className="lang-switch" type="button" onClick={toggleLang}>
           {lang === "es" ? "EN" : "ES"}
         </button>
