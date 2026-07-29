@@ -35,8 +35,8 @@ export default function AboutUs() {
               <span>{t("proof.years")}</span>
             </div>
             <div>
-              <strong>ESOMAR</strong>
-              <span>{t("proof.member")}</span>
+              <strong>LATAM</strong>
+              <span>Mexico + Colombia</span>
             </div>
             <div>
               <strong>CRM</strong>

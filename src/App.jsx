@@ -4,6 +4,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import CookieBanner from "./components/CookieBanner";
 import Home from "./pages/Home";
+import Join from "./pages/Join";
 import AboutUs from "./pages/AboutUs";
 import Services from "./pages/Services";
 import ForResearchTeams from "./pages/ForResearchTeams";
@@ -25,6 +26,7 @@ export default function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/join" element={<Join />} />
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/services" element={<Services />} />
         <Route path="/for-research-teams" element={<ForResearchTeams />} />
